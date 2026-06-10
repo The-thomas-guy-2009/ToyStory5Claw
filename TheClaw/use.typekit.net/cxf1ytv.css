@@ -1,0 +1,22 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * antique-olive:
+ *   - http://typekit.com/eulas/000000000000000077359e8b
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2024-12-06 21:14:57 UTC"}*/
+
+@import url("../p.typekit.net/p_s%3D1%26k%3Dcxf1ytv%26ht%3Dtk%26f%3D11045%26a%3D49452206%26app%3Dtypekit%26e%3Dcss.css");
+
+@font-face {
+font-family:"antique-olive";
+src:url("https://use.typekit.net/af/ec0d4b/000000000000000077359e8b/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("https://use.typekit.net/af/ec0d4b/000000000000000077359e8b/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("https://use.typekit.net/af/ec0d4b/000000000000000077359e8b/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+.tk-antique-olive { font-family: "antique-olive",sans-serif; }

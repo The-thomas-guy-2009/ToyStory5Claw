@@ -1,0 +1,71 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * ropa-soft-pro:
+ *   - http://typekit.com/eulas/00000000000000007735aed8
+ *   - http://typekit.com/eulas/00000000000000007735aeda
+ *   - http://typekit.com/eulas/00000000000000007735aedd
+ *   - http://typekit.com/eulas/00000000000000007735aedf
+ *   - http://typekit.com/eulas/00000000000000007735aee1
+ *   - http://typekit.com/eulas/00000000000000007735aee3
+ *   - http://typekit.com/eulas/00000000000000007735aee5
+ *   - http://typekit.com/eulas/00000000000000007735aee8
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2026-05-06 12:50:49 UTC"}*/
+
+@import url("../p.typekit.net/p_s%3D1%26k%3Dlth1geo%26ht%3Dtk%26f%3D34179.34180.34181.34182.34183.34184.34185.34187%26a%3D131102157%26app%3Dtypekit%26e%3Dcss.css");
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/8c2515/00000000000000007735aed8/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff2"),url("https://use.typekit.net/af/8c2515/00000000000000007735aed8/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff"),url("https://use.typekit.net/af/8c2515/00000000000000007735aed8/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/e45239/00000000000000007735aeda/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/e45239/00000000000000007735aeda/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/e45239/00000000000000007735aeda/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/33eb2c/00000000000000007735aedd/31/l?subset_id=2&fvd=n5&v=3") format("woff2"),url("https://use.typekit.net/af/33eb2c/00000000000000007735aedd/31/d?subset_id=2&fvd=n5&v=3") format("woff"),url("https://use.typekit.net/af/33eb2c/00000000000000007735aedd/31/a?subset_id=2&fvd=n5&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/04bd98/00000000000000007735aedf/31/l?subset_id=2&fvd=i5&v=3") format("woff2"),url("https://use.typekit.net/af/04bd98/00000000000000007735aedf/31/d?subset_id=2&fvd=i5&v=3") format("woff"),url("https://use.typekit.net/af/04bd98/00000000000000007735aedf/31/a?subset_id=2&fvd=i5&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/dbc020/00000000000000007735aee1/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("https://use.typekit.net/af/dbc020/00000000000000007735aee1/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("https://use.typekit.net/af/dbc020/00000000000000007735aee1/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/7aa24f/00000000000000007735aee3/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff2"),url("https://use.typekit.net/af/7aa24f/00000000000000007735aee3/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff"),url("https://use.typekit.net/af/7aa24f/00000000000000007735aee3/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/aeefbe/00000000000000007735aee5/31/l?subset_id=2&fvd=n8&v=3") format("woff2"),url("https://use.typekit.net/af/aeefbe/00000000000000007735aee5/31/d?subset_id=2&fvd=n8&v=3") format("woff"),url("https://use.typekit.net/af/aeefbe/00000000000000007735aee5/31/a?subset_id=2&fvd=n8&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ropa-soft-pro";
+src:url("https://use.typekit.net/af/806e46/00000000000000007735aee8/31/l?subset_id=2&fvd=n9&v=3") format("woff2"),url("https://use.typekit.net/af/806e46/00000000000000007735aee8/31/d?subset_id=2&fvd=n9&v=3") format("woff"),url("https://use.typekit.net/af/806e46/00000000000000007735aee8/31/a?subset_id=2&fvd=n9&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:900;font-stretch:normal;
+}
+
+.tk-ropa-soft-pro { font-family: "ropa-soft-pro",sans-serif; }
